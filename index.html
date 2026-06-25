@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Echo Run — Reversal Platformer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="page">
+
+  <header>
+    <div class="logo-wrap">
+      <div class="logo-icon">👾</div>
+      <div class="logo-text"><span>Echo</span> Run</div>
+    </div>
+    <div class="badge">Canvas · JS · 2025</div>
+  </header>
+
+  <div class="hero">
+    <p class="hero-eyebrow">Reversal Platformer</p>
+    <h1 class="hero-title">
+      Run from<br>
+      <span class="word-echo">your own past.</span>
+    </h1>
+    <p class="hero-sub">
+      Every move you make is recorded. Seconds later, your ghost replays it — and hunts you. Collect orbs. Survive your history.
+    </p>
+  </div>
+
+  <div class="game-shell">
+
+    <!-- HUD -->
+    <div class="hud">
+      <div class="hud-stat">
+        <span class="hud-label">Score</span>
+        <span class="hud-value val-score" id="score-val">0</span>
+      </div>
+      <div class="hud-divider"></div>
+      <div class="hud-stat">
+        <span class="hud-label">Lives</span>
+        <span class="hud-value val-lives" id="lives-val">❤ ❤ ❤</span>
+      </div>
+      <div class="hud-divider"></div>
+      <div class="hud-stat">
+        <span class="hud-label">Wave</span>
+        <span class="hud-value val-wave" id="wave-val">1</span>
+      </div>
+      <div class="hud-divider"></div>
+      <div class="hud-stat">
+        <span class="hud-label">Echo in</span>
+        <span class="hud-value val-echo" id="echo-val">5s</span>
+      </div>
+    </div>
+
+    <!-- CANVAS -->
+    <div style="position:relative;">
+      <canvas id="game-canvas" width="820" height="420"></canvas>
+      <div class="scanlines"></div>
+    </div>
+
+    <!-- CONTROLS -->
+    <div class="controls-bar">
+      <div class="ctrl-item">
+        <span class="key">←</span><span class="key">→</span>
+        <span>or</span>
+        <span class="key">A</span><span class="key">D</span>
+        <span>Move</span>
+      </div>
+      <div style="width:1px;height:20px;background:var(--border);"></div>
+      <div class="ctrl-item">
+        <span class="key">↑</span>
+        <span>or</span>
+        <span class="key">W</span>
+        <span>or</span>
+        <span class="key">Space</span>
+        <span>Jump</span>
+      </div>
+      <div style="width:1px;height:20px;background:var(--border);"></div>
+      <div class="ctrl-item">
+        <span class="key">R</span>
+        <span>Restart</span>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- INFO CARDS -->
+  <div class="info-row">
+    <div class="info-card c-blue">
+      <span class="info-icon">🏃</span>
+      <div class="info-title">Move &amp; Collect</div>
+      <div class="info-desc">Platform across the level and collect all glowing orbs. Each wave spawns more orbs and higher multipliers.</div>
+    </div>
+    <div class="info-card c-pink">
+      <span class="info-icon">👻</span>
+      <div class="info-title">Dodge Your Echo</div>
+      <div class="info-desc">After a countdown, your recorded path replays as a pink ghost — it mirrors every move you just made.</div>
+    </div>
+    <div class="info-card c-gold">
+      <span class="info-icon">⚡</span>
+      <div class="info-title">Survive the Waves</div>
+      <div class="info-desc">Each wave your echo releases sooner. Plan unpredictable paths — your future self needs space to exist.</div>
+    </div>
+  </div>
+
+  <footer>
+    <div class="footer-left">
+      Built for <strong>Week 3 Canvas Task</strong> — Theme: Reversal
+    </div>
+    <div class="footer-tag">HTML · Canvas API · Vanilla JS</div>
+  </footer>
+
+</div>
+
+<!-- ════════════════════════════ GAME ENGINE ════════════════════════════ -->
+<script src="script.js"></script>
+</body>
+</html>
